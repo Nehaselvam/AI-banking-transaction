@@ -1,0 +1,601 @@
+merchant_id,merchant_name,merchant_category,city,state,country,risk_level
+MERCH00001,Hotstar Premium,ENTERTAINMENT,Chennai,Tamil Nadu,India,MEDIUM
+MERCH00002,Flipkart Online #665,ONLINE_RETAIL,Dwarka,Delhi,India,MEDIUM
+MERCH00003,IRCTC Rail #568,TRAVEL,Thane,Maharashtra,India,LOW
+MERCH00004,Nature's Basket #960,GROCERY,Hyderabad,Telangana,India,LOW
+MERCH00005,RedBus Tickets #986,TRAVEL,Nizamabad,Telangana,India,MEDIUM
+MERCH00006,Nykaa Beauty #506,ONLINE_RETAIL,Madurai,Tamil Nadu,India,MEDIUM
+MERCH00007,Fortis Hospital #557,HEALTHCARE,Surat,Gujarat,India,LOW
+MERCH00008,Tata CLiQ #173,ONLINE_RETAIL,Dwarka,Delhi,India,MEDIUM
+MERCH00009,Samsung Plaza,ELECTRONICS,Noida,Uttar Pradesh,India,LOW
+MERCH00010,Reliance Fresh #773,GROCERY,Hyderabad,Telangana,India,LOW
+MERCH00011,Ajio Trends #517,ONLINE_RETAIL,Mysuru,Karnataka,India,MEDIUM
+MERCH00012,Nykaa Beauty,ONLINE_RETAIL,Nashik,Maharashtra,India,MEDIUM
+MERCH00013,MakeMyTrip Ltd #970,TRAVEL,Surat,Gujarat,India,CRITICAL
+MERCH00014,BigBasket Online #884,GROCERY,Nizamabad,Telangana,India,LOW
+MERCH00015,Adani Gas #149,UTILITIES,Kochi,Kerala,India,LOW
+MERCH00016,Nature's Basket,GROCERY,Surat,Gujarat,India,LOW
+MERCH00017,Blinkit Fast,GROCERY,Coimbatore,Tamil Nadu,India,LOW
+MERCH00018,MGL Gas,UTILITIES,Siliguri,West Bengal,India,LOW
+MERCH00019,Kalyan Jewellers,LUXURY,Kochi,Kerala,India,CRITICAL
+MERCH00020,Spencers Mart #909,GROCERY,Howrah,West Bengal,India,LOW
+MERCH00021,Zomato Food #707,DINING,Nashik,Maharashtra,India,LOW
+MERCH00022,MakeMyTrip Ltd,TRAVEL,Jaipur,Rajasthan,India,LOW
+MERCH00023,Nature's Basket #429,GROCERY,Kochi,Kerala,India,LOW
+MERCH00024,Netflix India #160,ENTERTAINMENT,Salem,Tamil Nadu,India,MEDIUM
+MERCH00025,Uber India Mobility #957,TRAVEL,Mangaluru,Karnataka,India,MEDIUM
+MERCH00026,Montblanc Boutique #877,LUXURY,Hyderabad,Telangana,India,HIGH
+MERCH00027,PVR INOX Cinemas,ENTERTAINMENT,Udaipur,Rajasthan,India,MEDIUM
+MERCH00028,Nature's Basket #768,GROCERY,Hubballi,Karnataka,India,LOW
+MERCH00029,Cafe Coffee Day #946,DINING,Kanpur,Uttar Pradesh,India,LOW
+MERCH00030,Reliance Fresh,GROCERY,Chennai,Tamil Nadu,India,LOW
+MERCH00031,McDonalds India,DINING,Thiruvananthapuram,Kerala,India,CRITICAL
+MERCH00032,MakeMyTrip Ltd,TRAVEL,Warangal,Telangana,India,MEDIUM
+MERCH00033,Nature's Basket,GROCERY,Surat,Gujarat,India,LOW
+MERCH00034,Spencers Mart #264,GROCERY,Howrah,West Bengal,India,LOW
+MERCH00035,Nature's Basket #900,GROCERY,Thrissur,Kerala,India,LOW
+MERCH00036,Titan Watch Studio #872,LUXURY,Warangal,Telangana,India,HIGH
+MERCH00037,Fortis Hospital #447,HEALTHCARE,Pune,Maharashtra,India,LOW
+MERCH00038,Croma Megastore,ELECTRONICS,Thiruvananthapuram,Kerala,India,MEDIUM
+MERCH00039,DMart Supercenter #179,GROCERY,Kota,Rajasthan,India,LOW
+MERCH00040,Zepto Express #150,GROCERY,Kota,Rajasthan,India,LOW
+MERCH00041,Zepto Express,GROCERY,Kota,Rajasthan,India,LOW
+MERCH00042,Dominos Pizza #537,DINING,Jodhpur,Rajasthan,India,LOW
+MERCH00043,IRCTC Rail #762,TRAVEL,North Delhi,Delhi,India,MEDIUM
+MERCH00044,Swiggy Bites #839,DINING,Rajkot,Gujarat,India,LOW
+MERCH00045,Fortis Hospital #811,HEALTHCARE,Siliguri,West Bengal,India,LOW
+MERCH00046,Lenovo Exclusive #508,ELECTRONICS,Mysuru,Karnataka,India,MEDIUM
+MERCH00047,Swiggy Bites #894,DINING,North Delhi,Delhi,India,LOW
+MERCH00048,Nature's Basket #554,GROCERY,New Delhi,Delhi,India,LOW
+MERCH00049,Myntra Fashion #569,ONLINE_RETAIL,Kochi,Kerala,India,MEDIUM
+MERCH00050,Barbeque Nation #511,DINING,Kota,Rajasthan,India,LOW
+MERCH00051,IndiGo Airlines #973,TRAVEL,Kolkata,West Bengal,India,MEDIUM
+MERCH00052,Apple Store India #597,ELECTRONICS,South Delhi,Delhi,India,MEDIUM
+MERCH00053,Ajio Trends #590,ONLINE_RETAIL,South Delhi,Delhi,India,MEDIUM
+MERCH00054,More Retail #367,GROCERY,Warangal,Telangana,India,LOW
+MERCH00055,Swiggy Bites,DINING,Nagpur,Maharashtra,India,LOW
+MERCH00056,Amazon India #443,ONLINE_RETAIL,Kolkata,West Bengal,India,MEDIUM
+MERCH00057,Swiggy Bites #453,DINING,Kolkata,West Bengal,India,LOW
+MERCH00058,PVR INOX Cinemas,ENTERTAINMENT,Thrissur,Kerala,India,MEDIUM
+MERCH00059,Flipkart Online #441,ONLINE_RETAIL,Dwarka,Delhi,India,MEDIUM
+MERCH00060,Cafe Coffee Day,DINING,South Delhi,Delhi,India,LOW
+MERCH00061,Kalyan Jewellers #770,LUXURY,Kozhikode,Kerala,India,MEDIUM
+MERCH00062,Myntra Fashion,ONLINE_RETAIL,Mysuru,Karnataka,India,MEDIUM
+MERCH00063,Dr Lal PathLabs #810,HEALTHCARE,Bengaluru,Karnataka,India,LOW
+MERCH00064,Tata Power #225,UTILITIES,Hyderabad,Telangana,India,LOW
+MERCH00065,Nature's Basket #739,GROCERY,Pune,Maharashtra,India,LOW
+MERCH00066,Barbeque Nation #950,DINING,Pune,Maharashtra,India,LOW
+MERCH00067,Barbeque Nation #139,DINING,Durgapur,West Bengal,India,LOW
+MERCH00068,Air India,TRAVEL,Dwarka,Delhi,India,MEDIUM
+MERCH00069,Reliance Fresh,GROCERY,Siliguri,West Bengal,India,LOW
+MERCH00070,Apple Store India #572,ELECTRONICS,Madurai,Tamil Nadu,India,MEDIUM
+MERCH00071,Reliance Fresh #834,GROCERY,Coimbatore,Tamil Nadu,India,LOW
+MERCH00072,Tata Power,UTILITIES,Mumbai,Maharashtra,India,LOW
+MERCH00073,Cafe Coffee Day #380,DINING,Siliguri,West Bengal,India,LOW
+MERCH00074,Flipkart Online #152,ONLINE_RETAIL,Rajkot,Gujarat,India,MEDIUM
+MERCH00075,Vijay Sales,ELECTRONICS,Surat,Gujarat,India,MEDIUM
+MERCH00076,Zepto Express #427,GROCERY,Howrah,West Bengal,India,LOW
+MERCH00077,Meesho Mart #921,ONLINE_RETAIL,Kolkata,West Bengal,India,CRITICAL
+MERCH00078,Hotstar Premium,ENTERTAINMENT,Surat,Gujarat,India,MEDIUM
+MERCH00079,Zepto Express #962,GROCERY,Kanpur,Uttar Pradesh,India,CRITICAL
+MERCH00080,Barbeque Nation,DINING,Vadodara,Gujarat,India,LOW
+MERCH00081,BSES Yamuna #832,UTILITIES,Bengaluru,Karnataka,India,LOW
+MERCH00082,BSES Yamuna #422,UTILITIES,Dwarka,Delhi,India,LOW
+MERCH00083,Air India,TRAVEL,Jaipur,Rajasthan,India,MEDIUM
+MERCH00084,Flipkart Online #687,ONLINE_RETAIL,Nagpur,Maharashtra,India,MEDIUM
+MERCH00085,IndiGo Airlines,TRAVEL,Varanasi,Uttar Pradesh,India,MEDIUM
+MERCH00086,DMart Supercenter #687,GROCERY,Kozhikode,Kerala,India,LOW
+MERCH00087,Myntra Fashion,ONLINE_RETAIL,Vadodara,Gujarat,India,MEDIUM
+MERCH00088,WazirX Crypto #507,CRYPTO,Mysuru,Karnataka,India,MEDIUM
+MERCH00089,Zepto Express,GROCERY,Durgapur,West Bengal,India,LOW
+MERCH00090,Spotify India,ENTERTAINMENT,Dwarka,Delhi,India,MEDIUM
+MERCH00091,Apollo Pharmacy #427,HEALTHCARE,Lucknow,Uttar Pradesh,India,LOW
+MERCH00092,Nykaa Beauty #935,ONLINE_RETAIL,Madurai,Tamil Nadu,India,MEDIUM
+MERCH00093,Meesho Mart,ONLINE_RETAIL,Mangaluru,Karnataka,India,MEDIUM
+MERCH00094,Yatra Online #236,TRAVEL,Kochi,Kerala,India,MEDIUM
+MERCH00095,Spotify India #443,ENTERTAINMENT,Madurai,Tamil Nadu,India,CRITICAL
+MERCH00096,Barbeque Nation #395,DINING,Mysuru,Karnataka,India,LOW
+MERCH00097,Poorvika Mobiles,ELECTRONICS,Lucknow,Uttar Pradesh,India,MEDIUM
+MERCH00098,Tata Power #974,UTILITIES,Nizamabad,Telangana,India,LOW
+MERCH00099,Spencers Mart,GROCERY,Udaipur,Rajasthan,India,LOW
+MERCH00100,Croma Megastore,ELECTRONICS,New Delhi,Delhi,India,HIGH
+MERCH00101,Blinkit Fast #911,GROCERY,Warangal,Telangana,India,LOW
+MERCH00102,Amazon India,ONLINE_RETAIL,Bengaluru,Karnataka,India,MEDIUM
+MERCH00103,Croma Megastore #342,ELECTRONICS,Jaipur,Rajasthan,India,LOW
+MERCH00104,Titan Watch Studio #766,LUXURY,Howrah,West Bengal,India,CRITICAL
+MERCH00105,Swiggy Bites #219,DINING,Rajkot,Gujarat,India,LOW
+MERCH00106,Reliance Fresh #339,GROCERY,South Delhi,Delhi,India,LOW
+MERCH00107,Meesho Mart,ONLINE_RETAIL,Hubballi,Karnataka,India,MEDIUM
+MERCH00108,Vijay Sales #148,ELECTRONICS,Chennai,Tamil Nadu,India,MEDIUM
+MERCH00109,Uber India Mobility #558,TRAVEL,Kozhikode,Kerala,India,MEDIUM
+MERCH00110,Croma Megastore #604,ELECTRONICS,Jaipur,Rajasthan,India,MEDIUM
+MERCH00111,Dr Lal PathLabs #102,HEALTHCARE,Mysuru,Karnataka,India,LOW
+MERCH00112,Titan Watch Studio #595,LUXURY,Kozhikode,Kerala,India,MEDIUM
+MERCH00113,Kalyan Jewellers #578,LUXURY,Kota,Rajasthan,India,MEDIUM
+MERCH00114,Zepto Express #860,GROCERY,Pune,Maharashtra,India,LOW
+MERCH00115,Zomato Food,DINING,Dwarka,Delhi,India,LOW
+MERCH00116,Flipkart Online #552,ONLINE_RETAIL,Kanpur,Uttar Pradesh,India,LOW
+MERCH00117,Poorvika Mobiles,ELECTRONICS,Mangaluru,Karnataka,India,MEDIUM
+MERCH00118,More Retail #414,GROCERY,Mysuru,Karnataka,India,LOW
+MERCH00119,PVR INOX Cinemas #437,ENTERTAINMENT,Surat,Gujarat,India,MEDIUM
+MERCH00120,Ola Cabs,TRAVEL,Siliguri,West Bengal,India,MEDIUM
+MERCH00121,Reliance Digital #144,ELECTRONICS,Ahmedabad,Gujarat,India,MEDIUM
+MERCH00122,Swiggy Bites #685,DINING,Noida,Uttar Pradesh,India,LOW
+MERCH00123,Titan Watch Studio,LUXURY,Noida,Uttar Pradesh,India,HIGH
+MERCH00124,Spotify India,ENTERTAINMENT,Chennai,Tamil Nadu,India,MEDIUM
+MERCH00125,Tata CLiQ,ONLINE_RETAIL,Thiruvananthapuram,Kerala,India,MEDIUM
+MERCH00126,Reliance Fresh,GROCERY,Nashik,Maharashtra,India,LOW
+MERCH00127,Airtel Postpaid #395,UTILITIES,Nizamabad,Telangana,India,LOW
+MERCH00128,Ajio Trends #982,ONLINE_RETAIL,Thiruvananthapuram,Kerala,India,MEDIUM
+MERCH00129,Spencers Mart #298,GROCERY,Nizamabad,Telangana,India,LOW
+MERCH00130,Netflix India,ENTERTAINMENT,Kanpur,Uttar Pradesh,India,MEDIUM
+MERCH00131,BSES Yamuna #271,UTILITIES,Mysuru,Karnataka,India,LOW
+MERCH00132,Cafe Coffee Day #104,DINING,Salem,Tamil Nadu,India,LOW
+MERCH00133,Dominos Pizza #437,DINING,Nagpur,Maharashtra,India,LOW
+MERCH00134,Haldirams Sweets #365,DINING,Jodhpur,Rajasthan,India,LOW
+MERCH00135,Montblanc Boutique,LUXURY,Noida,Uttar Pradesh,India,CRITICAL
+MERCH00136,BookMyShow #530,ENTERTAINMENT,Coimbatore,Tamil Nadu,India,MEDIUM
+MERCH00137,Starbucks Coffee,DINING,Howrah,West Bengal,India,LOW
+MERCH00138,IRCTC Rail,TRAVEL,Jaipur,Rajasthan,India,MEDIUM
+MERCH00139,McDonalds India,DINING,Bengaluru,Karnataka,India,MEDIUM
+MERCH00140,CoinSwitch Kuber #273,CRYPTO,Warangal,Telangana,India,CRITICAL
+MERCH00141,McDonalds India #950,DINING,Thiruvananthapuram,Kerala,India,LOW
+MERCH00142,More Retail #454,GROCERY,Coimbatore,Tamil Nadu,India,LOW
+MERCH00143,Nature's Basket,GROCERY,Surat,Gujarat,India,LOW
+MERCH00144,Barbeque Nation,DINING,Thiruvananthapuram,Kerala,India,LOW
+MERCH00145,Apollo Pharmacy #905,HEALTHCARE,Siliguri,West Bengal,India,LOW
+MERCH00146,Hotstar Premium #151,ENTERTAINMENT,Surat,Gujarat,India,MEDIUM
+MERCH00147,Nykaa Beauty #551,ONLINE_RETAIL,Madurai,Tamil Nadu,India,MEDIUM
+MERCH00148,BigBasket Online #606,GROCERY,Pune,Maharashtra,India,LOW
+MERCH00149,Cafe Coffee Day,DINING,Kota,Rajasthan,India,LOW
+MERCH00150,Stake Global Gaming #477,GAMBLING,Kota,Rajasthan,India,CRITICAL
+MERCH00151,Flipkart Online,ONLINE_RETAIL,South Delhi,Delhi,India,MEDIUM
+MERCH00152,McDonalds India,DINING,Chennai,Tamil Nadu,India,LOW
+MERCH00153,Fortis Hospital #751,HEALTHCARE,Kochi,Kerala,India,LOW
+MERCH00154,DMart Supercenter,GROCERY,New Delhi,Delhi,India,LOW
+MERCH00155,Tata CLiQ #864,ONLINE_RETAIL,Warangal,Telangana,India,MEDIUM
+MERCH00156,Uber India Mobility,TRAVEL,Nizamabad,Telangana,India,MEDIUM
+MERCH00157,DMart Supercenter #743,GROCERY,Vadodara,Gujarat,India,CRITICAL
+MERCH00158,Amazon India #608,ONLINE_RETAIL,North Delhi,Delhi,India,MEDIUM
+MERCH00159,Nature's Basket,GROCERY,Vadodara,Gujarat,India,LOW
+MERCH00160,1mg Healthcare #146,HEALTHCARE,Thiruvananthapuram,Kerala,India,LOW
+MERCH00161,Blinkit Fast,GROCERY,Hubballi,Karnataka,India,LOW
+MERCH00162,Nykaa Beauty,ONLINE_RETAIL,Chennai,Tamil Nadu,India,MEDIUM
+MERCH00163,Louis Vuitton Mumbai #183,LUXURY,Hyderabad,Telangana,India,HIGH
+MERCH00164,SonyLIV Subscriptions #502,ENTERTAINMENT,Dwarka,Delhi,India,MEDIUM
+MERCH00165,Reliance Fresh #530,GROCERY,Howrah,West Bengal,India,LOW
+MERCH00166,Haldirams Sweets #513,DINING,Nashik,Maharashtra,India,LOW
+MERCH00167,MedPlus Mart #640,HEALTHCARE,Bengaluru,Karnataka,India,LOW
+MERCH00168,Starbucks Coffee #657,DINING,Warangal,Telangana,India,LOW
+MERCH00169,Flipkart Online,ONLINE_RETAIL,Kochi,Kerala,India,CRITICAL
+MERCH00170,Cafe Coffee Day #576,DINING,Nizamabad,Telangana,India,LOW
+MERCH00171,IRCTC Rail #349,TRAVEL,Bengaluru,Karnataka,India,MEDIUM
+MERCH00172,Max Healthcare,HEALTHCARE,South Delhi,Delhi,India,LOW
+MERCH00173,Spotify India,ENTERTAINMENT,Hyderabad,Telangana,India,MEDIUM
+MERCH00174,Nature's Basket #656,GROCERY,Noida,Uttar Pradesh,India,LOW
+MERCH00175,Fortis Hospital #676,HEALTHCARE,Thane,Maharashtra,India,LOW
+MERCH00176,Jio Infocomm,UTILITIES,Kota,Rajasthan,India,LOW
+MERCH00177,Zomato Food #655,DINING,Mumbai,Maharashtra,India,LOW
+MERCH00178,Haldirams Sweets #214,DINING,Noida,Uttar Pradesh,India,LOW
+MERCH00179,CoinDCX Exchange #949,CRYPTO,Coimbatore,Tamil Nadu,India,LOW
+MERCH00180,Zomato Food #715,DINING,Nagpur,Maharashtra,India,LOW
+MERCH00181,Swiggy Bites #162,DINING,South Delhi,Delhi,India,LOW
+MERCH00182,Spencers Mart #865,GROCERY,Thrissur,Kerala,India,LOW
+MERCH00183,BigBasket Online,GROCERY,Bengaluru,Karnataka,India,LOW
+MERCH00184,Hotstar Premium #547,ENTERTAINMENT,Madurai,Tamil Nadu,India,MEDIUM
+MERCH00185,Dominos Pizza #144,DINING,Madurai,Tamil Nadu,India,LOW
+MERCH00186,Blinkit Fast #689,GROCERY,Kota,Rajasthan,India,LOW
+MERCH00187,MedPlus Mart,HEALTHCARE,Kolkata,West Bengal,India,HIGH
+MERCH00188,Swiggy Bites,DINING,Durgapur,West Bengal,India,LOW
+MERCH00189,Myntra Fashion #663,ONLINE_RETAIL,Lucknow,Uttar Pradesh,India,MEDIUM
+MERCH00190,BigBasket Online #638,GROCERY,Chennai,Tamil Nadu,India,CRITICAL
+MERCH00191,Tata CLiQ #342,ONLINE_RETAIL,Surat,Gujarat,India,MEDIUM
+MERCH00192,Reliance Digital,ELECTRONICS,Ahmedabad,Gujarat,India,MEDIUM
+MERCH00193,Nature's Basket #544,GROCERY,Surat,Gujarat,India,LOW
+MERCH00194,Nykaa Beauty,ONLINE_RETAIL,Varanasi,Uttar Pradesh,India,MEDIUM
+MERCH00195,BigBasket Online #827,GROCERY,Nashik,Maharashtra,India,LOW
+MERCH00196,MPL Games #423,GAMBLING,Vadodara,Gujarat,India,LOW
+MERCH00197,PVR INOX Cinemas #829,ENTERTAINMENT,Lucknow,Uttar Pradesh,India,MEDIUM
+MERCH00198,RedBus Tickets,TRAVEL,Hyderabad,Telangana,India,MEDIUM
+MERCH00199,Tata CLiQ #487,ONLINE_RETAIL,Mysuru,Karnataka,India,HIGH
+MERCH00200,Poorvika Mobiles #242,ELECTRONICS,South Delhi,Delhi,India,MEDIUM
+MERCH00201,Apple Store India #639,ELECTRONICS,Jaipur,Rajasthan,India,LOW
+MERCH00202,Ola Cabs #346,TRAVEL,Nashik,Maharashtra,India,MEDIUM
+MERCH00203,Betway India #375,GAMBLING,Chennai,Tamil Nadu,India,LOW
+MERCH00204,Flipkart Online #483,ONLINE_RETAIL,Hyderabad,Telangana,India,MEDIUM
+MERCH00205,Cafe Coffee Day #106,DINING,Udaipur,Rajasthan,India,LOW
+MERCH00206,Reliance Digital #673,ELECTRONICS,Hyderabad,Telangana,India,MEDIUM
+MERCH00207,MedPlus Mart,HEALTHCARE,North Delhi,Delhi,India,LOW
+MERCH00208,Cafe Coffee Day #266,DINING,Jaipur,Rajasthan,India,LOW
+MERCH00209,Flipkart Online #301,ONLINE_RETAIL,Hyderabad,Telangana,India,MEDIUM
+MERCH00210,IndiGo Airlines,TRAVEL,Warangal,Telangana,India,MEDIUM
+MERCH00211,Myntra Fashion #253,ONLINE_RETAIL,Noida,Uttar Pradesh,India,MEDIUM
+MERCH00212,More Retail #514,GROCERY,Jodhpur,Rajasthan,India,LOW
+MERCH00213,Starbucks Coffee #490,DINING,Mumbai,Maharashtra,India,LOW
+MERCH00214,Barbeque Nation #267,DINING,Dwarka,Delhi,India,LOW
+MERCH00215,Vijay Sales,ELECTRONICS,New Delhi,Delhi,India,MEDIUM
+MERCH00216,McDonalds India,DINING,Kochi,Kerala,India,LOW
+MERCH00217,Reliance Fresh,GROCERY,Dwarka,Delhi,India,LOW
+MERCH00218,Nykaa Beauty #206,ONLINE_RETAIL,Varanasi,Uttar Pradesh,India,MEDIUM
+MERCH00219,Louis Vuitton Mumbai,LUXURY,Kota,Rajasthan,India,HIGH
+MERCH00220,Flipkart Online,ONLINE_RETAIL,Dwarka,Delhi,India,MEDIUM
+MERCH00221,Cafe Coffee Day #466,DINING,Noida,Uttar Pradesh,India,LOW
+MERCH00222,Spencers Mart #926,GROCERY,Kolkata,West Bengal,India,LOW
+MERCH00223,Jio Infocomm,UTILITIES,Ahmedabad,Gujarat,India,LOW
+MERCH00224,Netflix India,ENTERTAINMENT,Kochi,Kerala,India,MEDIUM
+MERCH00225,Ethos Luxury Watches,LUXURY,Agra,Uttar Pradesh,India,HIGH
+MERCH00226,Ajio Trends #127,ONLINE_RETAIL,Warangal,Telangana,India,HIGH
+MERCH00227,Meesho Mart #341,ONLINE_RETAIL,Durgapur,West Bengal,India,MEDIUM
+MERCH00228,Ajio Trends,ONLINE_RETAIL,Howrah,West Bengal,India,MEDIUM
+MERCH00229,Nykaa Beauty,ONLINE_RETAIL,North Delhi,Delhi,India,MEDIUM
+MERCH00230,Dr Lal PathLabs,HEALTHCARE,Durgapur,West Bengal,India,LOW
+MERCH00231,MedPlus Mart #409,HEALTHCARE,Surat,Gujarat,India,LOW
+MERCH00232,PVR INOX Cinemas,ENTERTAINMENT,Varanasi,Uttar Pradesh,India,MEDIUM
+MERCH00233,IRCTC Rail,TRAVEL,Surat,Gujarat,India,MEDIUM
+MERCH00234,Max Healthcare #767,HEALTHCARE,Kochi,Kerala,India,LOW
+MERCH00235,DMart Supercenter #757,GROCERY,Coimbatore,Tamil Nadu,India,LOW
+MERCH00236,Swiggy Bites,DINING,Ahmedabad,Gujarat,India,LOW
+MERCH00237,Titan Watch Studio #871,LUXURY,Hyderabad,Telangana,India,MEDIUM
+MERCH00238,More Retail #169,GROCERY,Nagpur,Maharashtra,India,CRITICAL
+MERCH00239,Dominos Pizza #804,DINING,Siliguri,West Bengal,India,LOW
+MERCH00240,Fortis Hospital #108,HEALTHCARE,Jaipur,Rajasthan,India,LOW
+MERCH00241,IndiGo Airlines #764,TRAVEL,Nashik,Maharashtra,India,MEDIUM
+MERCH00242,WazirX Crypto #379,CRYPTO,Thrissur,Kerala,India,CRITICAL
+MERCH00243,Dr Lal PathLabs,HEALTHCARE,Siliguri,West Bengal,India,LOW
+MERCH00244,MakeMyTrip Ltd #164,TRAVEL,Kochi,Kerala,India,MEDIUM
+MERCH00245,Apple Store India #903,ELECTRONICS,Kanpur,Uttar Pradesh,India,CRITICAL
+MERCH00246,Reliance Fresh,GROCERY,Siliguri,West Bengal,India,LOW
+MERCH00247,Meesho Mart #867,ONLINE_RETAIL,Nizamabad,Telangana,India,MEDIUM
+MERCH00248,Blinkit Fast #713,GROCERY,Kolkata,West Bengal,India,LOW
+MERCH00249,Swiggy Bites #673,DINING,Coimbatore,Tamil Nadu,India,LOW
+MERCH00250,Zepto Express,GROCERY,Vadodara,Gujarat,India,LOW
+MERCH00251,Zomato Food #166,DINING,Kochi,Kerala,India,LOW
+MERCH00252,Croma Megastore #245,ELECTRONICS,Warangal,Telangana,India,LOW
+MERCH00253,Haldirams Sweets,DINING,Rajkot,Gujarat,India,LOW
+MERCH00254,Lenovo Exclusive,ELECTRONICS,Jodhpur,Rajasthan,India,CRITICAL
+MERCH00255,MGL Gas #355,UTILITIES,Mangaluru,Karnataka,India,LOW
+MERCH00256,Haldirams Sweets,DINING,Dwarka,Delhi,India,LOW
+MERCH00257,RedBus Tickets #764,TRAVEL,Varanasi,Uttar Pradesh,India,LOW
+MERCH00258,Nykaa Beauty,ONLINE_RETAIL,Salem,Tamil Nadu,India,MEDIUM
+MERCH00259,Haldirams Sweets #838,DINING,Surat,Gujarat,India,LOW
+MERCH00260,Haldirams Sweets #299,DINING,Ahmedabad,Gujarat,India,LOW
+MERCH00261,Nykaa Beauty #974,ONLINE_RETAIL,Warangal,Telangana,India,MEDIUM
+MERCH00262,WazirX Crypto #825,CRYPTO,Howrah,West Bengal,India,MEDIUM
+MERCH00263,Spotify India #736,ENTERTAINMENT,Udaipur,Rajasthan,India,MEDIUM
+MERCH00264,MGL Gas,UTILITIES,Kolkata,West Bengal,India,LOW
+MERCH00265,MakeMyTrip Ltd #893,TRAVEL,Kochi,Kerala,India,LOW
+MERCH00266,Netflix India,ENTERTAINMENT,Noida,Uttar Pradesh,India,MEDIUM
+MERCH00267,Dominos Pizza #421,DINING,Warangal,Telangana,India,LOW
+MERCH00268,Meesho Mart #116,ONLINE_RETAIL,Noida,Uttar Pradesh,India,MEDIUM
+MERCH00269,Myntra Fashion #796,ONLINE_RETAIL,Lucknow,Uttar Pradesh,India,MEDIUM
+MERCH00270,Ethos Luxury Watches,LUXURY,Jaipur,Rajasthan,India,LOW
+MERCH00271,Spotify India,ENTERTAINMENT,Ahmedabad,Gujarat,India,LOW
+MERCH00272,Hotstar Premium #549,ENTERTAINMENT,Howrah,West Bengal,India,MEDIUM
+MERCH00273,1mg Healthcare #970,HEALTHCARE,Hubballi,Karnataka,India,LOW
+MERCH00274,Meesho Mart #275,ONLINE_RETAIL,Jaipur,Rajasthan,India,MEDIUM
+MERCH00275,Yatra Online #933,TRAVEL,Kozhikode,Kerala,India,HIGH
+MERCH00276,Amazon India,ONLINE_RETAIL,Thrissur,Kerala,India,MEDIUM
+MERCH00277,IRCTC Rail,TRAVEL,South Delhi,Delhi,India,MEDIUM
+MERCH00278,Nykaa Beauty #842,ONLINE_RETAIL,Warangal,Telangana,India,MEDIUM
+MERCH00279,Ethos Luxury Watches #315,LUXURY,Udaipur,Rajasthan,India,CRITICAL
+MERCH00280,BigBasket Online #635,GROCERY,Bengaluru,Karnataka,India,LOW
+MERCH00281,Nykaa Beauty #750,ONLINE_RETAIL,Chennai,Tamil Nadu,India,MEDIUM
+MERCH00282,Haldirams Sweets #354,DINING,North Delhi,Delhi,India,LOW
+MERCH00283,Tata CLiQ,ONLINE_RETAIL,Thrissur,Kerala,India,MEDIUM
+MERCH00284,Montblanc Boutique,LUXURY,Lucknow,Uttar Pradesh,India,HIGH
+MERCH00285,Meesho Mart,ONLINE_RETAIL,Hyderabad,Telangana,India,MEDIUM
+MERCH00286,Zepto Express,GROCERY,Warangal,Telangana,India,LOW
+MERCH00287,Tata CLiQ,ONLINE_RETAIL,Ahmedabad,Gujarat,India,MEDIUM
+MERCH00288,Blinkit Fast #785,GROCERY,Thane,Maharashtra,India,LOW
+MERCH00289,Fortis Hospital #406,HEALTHCARE,Kanpur,Uttar Pradesh,India,LOW
+MERCH00290,IRCTC Rail #429,TRAVEL,Dwarka,Delhi,India,CRITICAL
+MERCH00291,Spotify India #888,ENTERTAINMENT,Hubballi,Karnataka,India,LOW
+MERCH00292,Swiggy Bites #194,DINING,Hyderabad,Telangana,India,LOW
+MERCH00293,DMart Supercenter #253,GROCERY,Thiruvananthapuram,Kerala,India,LOW
+MERCH00294,Croma Megastore,ELECTRONICS,Bengaluru,Karnataka,India,MEDIUM
+MERCH00295,Starbucks Coffee,DINING,Nizamabad,Telangana,India,LOW
+MERCH00296,Uber India Mobility #543,TRAVEL,New Delhi,Delhi,India,MEDIUM
+MERCH00297,Amazon India #603,ONLINE_RETAIL,Rajkot,Gujarat,India,MEDIUM
+MERCH00298,Amazon India #906,ONLINE_RETAIL,Varanasi,Uttar Pradesh,India,MEDIUM
+MERCH00299,MedPlus Mart #376,HEALTHCARE,Noida,Uttar Pradesh,India,LOW
+MERCH00300,Netflix India #721,ENTERTAINMENT,Thane,Maharashtra,India,MEDIUM
+MERCH00301,Ajio Trends #482,ONLINE_RETAIL,Kochi,Kerala,India,MEDIUM
+MERCH00302,Uber India Mobility #665,TRAVEL,Coimbatore,Tamil Nadu,India,MEDIUM
+MERCH00303,Reliance Digital #960,ELECTRONICS,Hubballi,Karnataka,India,MEDIUM
+MERCH00304,Uber India Mobility #203,TRAVEL,Surat,Gujarat,India,MEDIUM
+MERCH00305,Haldirams Sweets #391,DINING,Madurai,Tamil Nadu,India,LOW
+MERCH00306,Croma Megastore #495,ELECTRONICS,Nagpur,Maharashtra,India,MEDIUM
+MERCH00307,Poorvika Mobiles,ELECTRONICS,Madurai,Tamil Nadu,India,MEDIUM
+MERCH00308,Barbeque Nation #227,DINING,Mangaluru,Karnataka,India,LOW
+MERCH00309,Ola Cabs #700,TRAVEL,Noida,Uttar Pradesh,India,MEDIUM
+MERCH00310,Nykaa Beauty #703,ONLINE_RETAIL,Pune,Maharashtra,India,MEDIUM
+MERCH00311,Amazon India #474,ONLINE_RETAIL,Lucknow,Uttar Pradesh,India,MEDIUM
+MERCH00312,Air India,TRAVEL,Nashik,Maharashtra,India,MEDIUM
+MERCH00313,DMart Supercenter #756,GROCERY,Durgapur,West Bengal,India,CRITICAL
+MERCH00314,Netflix India #996,ENTERTAINMENT,Warangal,Telangana,India,MEDIUM
+MERCH00315,Meesho Mart #595,ONLINE_RETAIL,Rajkot,Gujarat,India,MEDIUM
+MERCH00316,Airtel Postpaid #644,UTILITIES,Siliguri,West Bengal,India,LOW
+MERCH00317,Binance Global #691,CRYPTO,Udaipur,Rajasthan,India,CRITICAL
+MERCH00318,Blinkit Fast #553,GROCERY,Kozhikode,Kerala,India,LOW
+MERCH00319,Zomato Food #148,DINING,Chennai,Tamil Nadu,India,LOW
+MERCH00320,1mg Healthcare #242,HEALTHCARE,Kanpur,Uttar Pradesh,India,MEDIUM
+MERCH00321,Hotstar Premium #272,ENTERTAINMENT,Kota,Rajasthan,India,MEDIUM
+MERCH00322,Poorvika Mobiles #595,ELECTRONICS,Nashik,Maharashtra,India,MEDIUM
+MERCH00323,Nature's Basket #301,GROCERY,Kozhikode,Kerala,India,LOW
+MERCH00324,Zomato Food #689,DINING,Howrah,West Bengal,India,LOW
+MERCH00325,Poorvika Mobiles #291,ELECTRONICS,Hubballi,Karnataka,India,MEDIUM
+MERCH00326,Hotstar Premium,ENTERTAINMENT,Jaipur,Rajasthan,India,MEDIUM
+MERCH00327,Vijay Sales #637,ELECTRONICS,North Delhi,Delhi,India,MEDIUM
+MERCH00328,Dr Lal PathLabs,HEALTHCARE,Kochi,Kerala,India,LOW
+MERCH00329,Samsung Plaza,ELECTRONICS,Durgapur,West Bengal,India,LOW
+MERCH00330,Nature's Basket #826,GROCERY,Kanpur,Uttar Pradesh,India,LOW
+MERCH00331,Apollo Pharmacy #585,HEALTHCARE,Pune,Maharashtra,India,LOW
+MERCH00332,Zepto Express,GROCERY,Kozhikode,Kerala,India,LOW
+MERCH00333,Reliance Fresh,GROCERY,Agra,Uttar Pradesh,India,LOW
+MERCH00334,Lenovo Exclusive #903,ELECTRONICS,Bengaluru,Karnataka,India,LOW
+MERCH00335,Meesho Mart #319,ONLINE_RETAIL,Rajkot,Gujarat,India,MEDIUM
+MERCH00336,Air India,TRAVEL,North Delhi,Delhi,India,MEDIUM
+MERCH00337,More Retail #267,GROCERY,South Delhi,Delhi,India,LOW
+MERCH00338,Nature's Basket #648,GROCERY,Jodhpur,Rajasthan,India,LOW
+MERCH00339,BigBasket Online #143,GROCERY,South Delhi,Delhi,India,LOW
+MERCH00340,CoinSwitch Kuber,CRYPTO,Nizamabad,Telangana,India,LOW
+MERCH00341,Myntra Fashion,ONLINE_RETAIL,Udaipur,Rajasthan,India,MEDIUM
+MERCH00342,MGL Gas,UTILITIES,Varanasi,Uttar Pradesh,India,LOW
+MERCH00343,MedPlus Mart #515,HEALTHCARE,Kochi,Kerala,India,LOW
+MERCH00344,Blinkit Fast #255,GROCERY,Vadodara,Gujarat,India,LOW
+MERCH00345,Ethos Luxury Watches #199,LUXURY,Mysuru,Karnataka,India,HIGH
+MERCH00346,Samsung Plaza #574,ELECTRONICS,Thrissur,Kerala,India,MEDIUM
+MERCH00347,More Retail #633,GROCERY,Jodhpur,Rajasthan,India,LOW
+MERCH00348,Stake Global Gaming #947,GAMBLING,Varanasi,Uttar Pradesh,India,HIGH
+MERCH00349,IndiGo Airlines #486,TRAVEL,Chennai,Tamil Nadu,India,CRITICAL
+MERCH00350,Spencers Mart #747,GROCERY,Agra,Uttar Pradesh,India,LOW
+MERCH00351,Swiggy Bites #649,DINING,Siliguri,West Bengal,India,LOW
+MERCH00352,Blinkit Fast #542,GROCERY,Kozhikode,Kerala,India,LOW
+MERCH00353,More Retail #513,GROCERY,Kochi,Kerala,India,LOW
+MERCH00354,More Retail,GROCERY,Warangal,Telangana,India,LOW
+MERCH00355,Meesho Mart #282,ONLINE_RETAIL,Siliguri,West Bengal,India,MEDIUM
+MERCH00356,Haldirams Sweets #597,DINING,Hyderabad,Telangana,India,LOW
+MERCH00357,Vijay Sales #682,ELECTRONICS,Surat,Gujarat,India,MEDIUM
+MERCH00358,Myntra Fashion #971,ONLINE_RETAIL,Mangaluru,Karnataka,India,MEDIUM
+MERCH00359,Croma Megastore #817,ELECTRONICS,Hubballi,Karnataka,India,MEDIUM
+MERCH00360,Zepto Express #278,GROCERY,Warangal,Telangana,India,LOW
+MERCH00361,Dominos Pizza #745,DINING,Mysuru,Karnataka,India,LOW
+MERCH00362,Jio Infocomm #875,UTILITIES,Madurai,Tamil Nadu,India,LOW
+MERCH00363,Samsung Plaza,ELECTRONICS,Hyderabad,Telangana,India,MEDIUM
+MERCH00364,Nykaa Beauty,ONLINE_RETAIL,Vadodara,Gujarat,India,MEDIUM
+MERCH00365,BigBasket Online,GROCERY,New Delhi,Delhi,India,LOW
+MERCH00366,Myntra Fashion,ONLINE_RETAIL,Nizamabad,Telangana,India,MEDIUM
+MERCH00367,BookMyShow #102,ENTERTAINMENT,Mangaluru,Karnataka,India,MEDIUM
+MERCH00368,Jio Infocomm,UTILITIES,Ahmedabad,Gujarat,India,LOW
+MERCH00369,Tata CLiQ #267,ONLINE_RETAIL,Udaipur,Rajasthan,India,MEDIUM
+MERCH00370,Yatra Online,TRAVEL,Ahmedabad,Gujarat,India,MEDIUM
+MERCH00371,Nature's Basket #149,GROCERY,Kota,Rajasthan,India,LOW
+MERCH00372,Lenovo Exclusive,ELECTRONICS,Mysuru,Karnataka,India,MEDIUM
+MERCH00373,Starbucks Coffee #297,DINING,Nashik,Maharashtra,India,LOW
+MERCH00374,Swiggy Bites #181,DINING,Hyderabad,Telangana,India,LOW
+MERCH00375,Barbeque Nation,DINING,Salem,Tamil Nadu,India,LOW
+MERCH00376,Reliance Digital,ELECTRONICS,New Delhi,Delhi,India,MEDIUM
+MERCH00377,Starbucks Coffee #959,DINING,Coimbatore,Tamil Nadu,India,LOW
+MERCH00378,Uber India Mobility,TRAVEL,Siliguri,West Bengal,India,MEDIUM
+MERCH00379,Flipkart Online,ONLINE_RETAIL,Thiruvananthapuram,Kerala,India,MEDIUM
+MERCH00380,Flipkart Online #245,ONLINE_RETAIL,Kozhikode,Kerala,India,HIGH
+MERCH00381,Yatra Online,TRAVEL,Bengaluru,Karnataka,India,MEDIUM
+MERCH00382,Dominos Pizza #208,DINING,Durgapur,West Bengal,India,LOW
+MERCH00383,Myntra Fashion #955,ONLINE_RETAIL,Dwarka,Delhi,India,MEDIUM
+MERCH00384,Max Healthcare,HEALTHCARE,Salem,Tamil Nadu,India,LOW
+MERCH00385,Croma Megastore #996,ELECTRONICS,Lucknow,Uttar Pradesh,India,MEDIUM
+MERCH00386,RedBus Tickets,TRAVEL,Warangal,Telangana,India,MEDIUM
+MERCH00387,Junglee Rummy #482,GAMBLING,Mangaluru,Karnataka,India,MEDIUM
+MERCH00388,Vijay Sales,ELECTRONICS,Nashik,Maharashtra,India,MEDIUM
+MERCH00389,Zomato Food,DINING,Ahmedabad,Gujarat,India,LOW
+MERCH00390,Meesho Mart,ONLINE_RETAIL,Chennai,Tamil Nadu,India,MEDIUM
+MERCH00391,Cafe Coffee Day #822,DINING,Hyderabad,Telangana,India,LOW
+MERCH00392,Cafe Coffee Day #109,DINING,Jaipur,Rajasthan,India,LOW
+MERCH00393,Vijay Sales #269,ELECTRONICS,Thrissur,Kerala,India,MEDIUM
+MERCH00394,Betway India #778,GAMBLING,Dwarka,Delhi,India,CRITICAL
+MERCH00395,Barbeque Nation,DINING,Surat,Gujarat,India,LOW
+MERCH00396,McDonalds India #180,DINING,Varanasi,Uttar Pradesh,India,LOW
+MERCH00397,Spencers Mart,GROCERY,Rajkot,Gujarat,India,LOW
+MERCH00398,Nature's Basket #388,GROCERY,Noida,Uttar Pradesh,India,LOW
+MERCH00399,Zepto Express #824,GROCERY,Surat,Gujarat,India,LOW
+MERCH00400,IRCTC Rail #693,TRAVEL,Hyderabad,Telangana,India,MEDIUM
+MERCH00401,CoinSwitch Kuber,CRYPTO,North Delhi,Delhi,India,MEDIUM
+MERCH00402,1mg Healthcare #266,HEALTHCARE,Thiruvananthapuram,Kerala,India,LOW
+MERCH00403,1mg Healthcare,HEALTHCARE,Hubballi,Karnataka,India,LOW
+MERCH00404,Jio Infocomm,UTILITIES,Udaipur,Rajasthan,India,LOW
+MERCH00405,Zepto Express #417,GROCERY,Hyderabad,Telangana,India,LOW
+MERCH00406,BigBasket Online #464,GROCERY,Kozhikode,Kerala,India,LOW
+MERCH00407,Airtel Postpaid #525,UTILITIES,Udaipur,Rajasthan,India,LOW
+MERCH00408,Zomato Food,DINING,New Delhi,Delhi,India,LOW
+MERCH00409,Hotstar Premium #259,ENTERTAINMENT,Coimbatore,Tamil Nadu,India,MEDIUM
+MERCH00410,McDonalds India,DINING,Nizamabad,Telangana,India,LOW
+MERCH00411,Swiggy Bites #206,DINING,Jaipur,Rajasthan,India,LOW
+MERCH00412,McDonalds India #710,DINING,Coimbatore,Tamil Nadu,India,LOW
+MERCH00413,Vijay Sales,ELECTRONICS,Lucknow,Uttar Pradesh,India,MEDIUM
+MERCH00414,Zepto Express,GROCERY,Salem,Tamil Nadu,India,LOW
+MERCH00415,Tanishq Jewellers,LUXURY,Thane,Maharashtra,India,HIGH
+MERCH00416,Amazon India,ONLINE_RETAIL,Dwarka,Delhi,India,MEDIUM
+MERCH00417,Hotstar Premium #214,ENTERTAINMENT,Jaipur,Rajasthan,India,MEDIUM
+MERCH00418,Zepto Express,GROCERY,Chennai,Tamil Nadu,India,LOW
+MERCH00419,Myntra Fashion #224,ONLINE_RETAIL,Surat,Gujarat,India,MEDIUM
+MERCH00420,Reliance Fresh,GROCERY,Hubballi,Karnataka,India,LOW
+MERCH00421,Haldirams Sweets,DINING,Madurai,Tamil Nadu,India,LOW
+MERCH00422,Tata CLiQ,ONLINE_RETAIL,Rajkot,Gujarat,India,MEDIUM
+MERCH00423,Vijay Sales #296,ELECTRONICS,Bengaluru,Karnataka,India,MEDIUM
+MERCH00424,McDonalds India,DINING,Durgapur,West Bengal,India,LOW
+MERCH00425,Poorvika Mobiles #411,ELECTRONICS,Dwarka,Delhi,India,LOW
+MERCH00426,Spencers Mart #840,GROCERY,Thiruvananthapuram,Kerala,India,LOW
+MERCH00427,Fortis Hospital #957,HEALTHCARE,Kochi,Kerala,India,LOW
+MERCH00428,Spotify India #312,ENTERTAINMENT,Varanasi,Uttar Pradesh,India,MEDIUM
+MERCH00429,Titan Watch Studio #159,LUXURY,New Delhi,Delhi,India,CRITICAL
+MERCH00430,PokerBaazi Hub #410,GAMBLING,Jodhpur,Rajasthan,India,LOW
+MERCH00431,Apple Store India #215,ELECTRONICS,Agra,Uttar Pradesh,India,MEDIUM
+MERCH00432,Netflix India #421,ENTERTAINMENT,Kota,Rajasthan,India,MEDIUM
+MERCH00433,Nature's Basket,GROCERY,North Delhi,Delhi,India,LOW
+MERCH00434,More Retail,GROCERY,Kozhikode,Kerala,India,HIGH
+MERCH00435,RedBus Tickets #583,TRAVEL,Siliguri,West Bengal,India,MEDIUM
+MERCH00436,Apple Store India,ELECTRONICS,New Delhi,Delhi,India,CRITICAL
+MERCH00437,Tanishq Jewellers #792,LUXURY,Jodhpur,Rajasthan,India,MEDIUM
+MERCH00438,Dominos Pizza,DINING,Nizamabad,Telangana,India,LOW
+MERCH00439,BigBasket Online #504,GROCERY,Noida,Uttar Pradesh,India,LOW
+MERCH00440,BigBasket Online #453,GROCERY,Durgapur,West Bengal,India,LOW
+MERCH00441,Nature's Basket,GROCERY,Madurai,Tamil Nadu,India,LOW
+MERCH00442,Adani Gas #623,UTILITIES,Vadodara,Gujarat,India,LOW
+MERCH00443,Ajio Trends,ONLINE_RETAIL,Surat,Gujarat,India,MEDIUM
+MERCH00444,Swiggy Bites #210,DINING,Kochi,Kerala,India,LOW
+MERCH00445,Tata CLiQ #999,ONLINE_RETAIL,Mumbai,Maharashtra,India,CRITICAL
+MERCH00446,Flipkart Online #227,ONLINE_RETAIL,Kozhikode,Kerala,India,MEDIUM
+MERCH00447,Vijay Sales #773,ELECTRONICS,Hubballi,Karnataka,India,MEDIUM
+MERCH00448,Zepto Express #585,GROCERY,South Delhi,Delhi,India,LOW
+MERCH00449,Air India #570,TRAVEL,Kozhikode,Kerala,India,MEDIUM
+MERCH00450,More Retail,GROCERY,North Delhi,Delhi,India,LOW
+MERCH00451,Nature's Basket,GROCERY,Kochi,Kerala,India,LOW
+MERCH00452,Amazon India,ONLINE_RETAIL,Thrissur,Kerala,India,CRITICAL
+MERCH00453,Uber India Mobility,TRAVEL,Rajkot,Gujarat,India,MEDIUM
+MERCH00454,Spotify India #402,ENTERTAINMENT,Mumbai,Maharashtra,India,MEDIUM
+MERCH00455,Adani Gas,UTILITIES,Siliguri,West Bengal,India,LOW
+MERCH00456,SonyLIV Subscriptions #837,ENTERTAINMENT,South Delhi,Delhi,India,MEDIUM
+MERCH00457,SonyLIV Subscriptions #391,ENTERTAINMENT,Hubballi,Karnataka,India,MEDIUM
+MERCH00458,More Retail,GROCERY,Hyderabad,Telangana,India,LOW
+MERCH00459,Blinkit Fast #280,GROCERY,Siliguri,West Bengal,India,LOW
+MERCH00460,Zomato Food #118,DINING,New Delhi,Delhi,India,LOW
+MERCH00461,Binance Global,CRYPTO,Rajkot,Gujarat,India,MEDIUM
+MERCH00462,Ajio Trends #210,ONLINE_RETAIL,Nizamabad,Telangana,India,MEDIUM
+MERCH00463,Samsung Plaza #626,ELECTRONICS,Warangal,Telangana,India,MEDIUM
+MERCH00464,Netflix India,ENTERTAINMENT,Mangaluru,Karnataka,India,MEDIUM
+MERCH00465,Croma Megastore,ELECTRONICS,Dwarka,Delhi,India,MEDIUM
+MERCH00466,Netflix India #751,ENTERTAINMENT,Surat,Gujarat,India,MEDIUM
+MERCH00467,BigBasket Online #885,GROCERY,Vadodara,Gujarat,India,LOW
+MERCH00468,BigBasket Online #750,GROCERY,Kochi,Kerala,India,LOW
+MERCH00469,Barbeque Nation #528,DINING,Madurai,Tamil Nadu,India,LOW
+MERCH00470,Max Healthcare #285,HEALTHCARE,South Delhi,Delhi,India,LOW
+MERCH00471,Tata Power #896,UTILITIES,Noida,Uttar Pradesh,India,LOW
+MERCH00472,PVR INOX Cinemas #124,ENTERTAINMENT,Pune,Maharashtra,India,MEDIUM
+MERCH00473,Yatra Online #376,TRAVEL,Surat,Gujarat,India,MEDIUM
+MERCH00474,Jio Infocomm,UTILITIES,Thrissur,Kerala,India,LOW
+MERCH00475,McDonalds India #597,DINING,Jaipur,Rajasthan,India,LOW
+MERCH00476,Air India #843,TRAVEL,Udaipur,Rajasthan,India,CRITICAL
+MERCH00477,McDonalds India,DINING,Bengaluru,Karnataka,India,LOW
+MERCH00478,Nature's Basket #332,GROCERY,Coimbatore,Tamil Nadu,India,LOW
+MERCH00479,Poorvika Mobiles #180,ELECTRONICS,Nagpur,Maharashtra,India,HIGH
+MERCH00480,Amazon India,ONLINE_RETAIL,North Delhi,Delhi,India,MEDIUM
+MERCH00481,Reliance Fresh #535,GROCERY,Varanasi,Uttar Pradesh,India,LOW
+MERCH00482,Poorvika Mobiles,ELECTRONICS,Mangaluru,Karnataka,India,MEDIUM
+MERCH00483,1mg Healthcare #744,HEALTHCARE,Hyderabad,Telangana,India,LOW
+MERCH00484,MakeMyTrip Ltd #550,TRAVEL,South Delhi,Delhi,India,MEDIUM
+MERCH00485,Nykaa Beauty,ONLINE_RETAIL,Mysuru,Karnataka,India,MEDIUM
+MERCH00486,Barbeque Nation #764,DINING,Mumbai,Maharashtra,India,LOW
+MERCH00487,Haldirams Sweets #786,DINING,Nagpur,Maharashtra,India,LOW
+MERCH00488,Cafe Coffee Day #670,DINING,Varanasi,Uttar Pradesh,India,LOW
+MERCH00489,Meesho Mart,ONLINE_RETAIL,Vadodara,Gujarat,India,HIGH
+MERCH00490,Zepto Express,GROCERY,Howrah,West Bengal,India,LOW
+MERCH00491,Haldirams Sweets #705,DINING,North Delhi,Delhi,India,LOW
+MERCH00492,Tata CLiQ #520,ONLINE_RETAIL,Thiruvananthapuram,Kerala,India,MEDIUM
+MERCH00493,Zomato Food #315,DINING,Jodhpur,Rajasthan,India,LOW
+MERCH00494,MGL Gas,UTILITIES,North Delhi,Delhi,India,LOW
+MERCH00495,Starbucks Coffee #264,DINING,Mysuru,Karnataka,India,LOW
+MERCH00496,Dr Lal PathLabs,HEALTHCARE,Mysuru,Karnataka,India,LOW
+MERCH00497,Myntra Fashion #826,ONLINE_RETAIL,Salem,Tamil Nadu,India,MEDIUM
+MERCH00498,DMart Supercenter #988,GROCERY,Kochi,Kerala,India,LOW
+MERCH00499,Amazon India #808,ONLINE_RETAIL,Hyderabad,Telangana,India,MEDIUM
+MERCH00500,Barbeque Nation #699,DINING,Rajkot,Gujarat,India,LOW
+MERCH00501,Myntra Fashion,ONLINE_RETAIL,Lucknow,Uttar Pradesh,India,MEDIUM
+MERCH00502,McDonalds India #810,DINING,Vadodara,Gujarat,India,LOW
+MERCH00503,Apple Store India #754,ELECTRONICS,Coimbatore,Tamil Nadu,India,MEDIUM
+MERCH00504,Cafe Coffee Day,DINING,Nizamabad,Telangana,India,LOW
+MERCH00505,SonyLIV Subscriptions #286,ENTERTAINMENT,Ahmedabad,Gujarat,India,MEDIUM
+MERCH00506,Meesho Mart #207,ONLINE_RETAIL,Chennai,Tamil Nadu,India,MEDIUM
+MERCH00507,Haldirams Sweets #715,DINING,Thrissur,Kerala,India,LOW
+MERCH00508,Samsung Plaza #493,ELECTRONICS,Bengaluru,Karnataka,India,MEDIUM
+MERCH00509,Apple Store India,ELECTRONICS,Mumbai,Maharashtra,India,CRITICAL
+MERCH00510,Flipkart Online,ONLINE_RETAIL,Siliguri,West Bengal,India,MEDIUM
+MERCH00511,Ethos Luxury Watches #669,LUXURY,Udaipur,Rajasthan,India,HIGH
+MERCH00512,Amazon India #821,ONLINE_RETAIL,Jaipur,Rajasthan,India,MEDIUM
+MERCH00513,SonyLIV Subscriptions #843,ENTERTAINMENT,Warangal,Telangana,India,MEDIUM
+MERCH00514,More Retail,GROCERY,Kanpur,Uttar Pradesh,India,LOW
+MERCH00515,Betway India,GAMBLING,Siliguri,West Bengal,India,LOW
+MERCH00516,MakeMyTrip Ltd #817,TRAVEL,Udaipur,Rajasthan,India,MEDIUM
+MERCH00517,McDonalds India #300,DINING,Kolkata,West Bengal,India,LOW
+MERCH00518,Fortis Hospital #774,HEALTHCARE,Nizamabad,Telangana,India,LOW
+MERCH00519,Meesho Mart #655,ONLINE_RETAIL,Surat,Gujarat,India,MEDIUM
+MERCH00520,Samsung Plaza #137,ELECTRONICS,Siliguri,West Bengal,India,MEDIUM
+MERCH00521,Ethos Luxury Watches #367,LUXURY,Hyderabad,Telangana,India,HIGH
+MERCH00522,McDonalds India #548,DINING,Rajkot,Gujarat,India,LOW
+MERCH00523,IRCTC Rail #910,TRAVEL,Jodhpur,Rajasthan,India,HIGH
+MERCH00524,Cafe Coffee Day #930,DINING,Salem,Tamil Nadu,India,LOW
+MERCH00525,MGL Gas #218,UTILITIES,Kolkata,West Bengal,India,LOW
+MERCH00526,Amazon India #397,ONLINE_RETAIL,Rajkot,Gujarat,India,MEDIUM
+MERCH00527,Zomato Food #158,DINING,New Delhi,Delhi,India,LOW
+MERCH00528,Amazon India #677,ONLINE_RETAIL,Ahmedabad,Gujarat,India,MEDIUM
+MERCH00529,Poorvika Mobiles #926,ELECTRONICS,Thiruvananthapuram,Kerala,India,MEDIUM
+MERCH00530,Yatra Online #650,TRAVEL,Lucknow,Uttar Pradesh,India,LOW
+MERCH00531,MPL Games #975,GAMBLING,Lucknow,Uttar Pradesh,India,CRITICAL
+MERCH00532,Barbeque Nation #160,DINING,Kozhikode,Kerala,India,LOW
+MERCH00533,Barbeque Nation #429,DINING,Thrissur,Kerala,India,LOW
+MERCH00534,WazirX Crypto #714,CRYPTO,Noida,Uttar Pradesh,India,MEDIUM
+MERCH00535,IndiGo Airlines,TRAVEL,Thiruvananthapuram,Kerala,India,CRITICAL
+MERCH00536,Haldirams Sweets,DINING,Nizamabad,Telangana,India,LOW
+MERCH00537,Ola Cabs,TRAVEL,Pune,Maharashtra,India,MEDIUM
+MERCH00538,Vijay Sales #367,ELECTRONICS,Nagpur,Maharashtra,India,MEDIUM
+MERCH00539,Nykaa Beauty #954,ONLINE_RETAIL,Siliguri,West Bengal,India,LOW
+MERCH00540,Dominos Pizza,DINING,Mumbai,Maharashtra,India,LOW
+MERCH00541,Dr Lal PathLabs #424,HEALTHCARE,Madurai,Tamil Nadu,India,LOW
+MERCH00542,Reliance Digital #526,ELECTRONICS,Udaipur,Rajasthan,India,MEDIUM
+MERCH00543,Poorvika Mobiles #693,ELECTRONICS,Mangaluru,Karnataka,India,MEDIUM
+MERCH00544,Starbucks Coffee #179,DINING,Lucknow,Uttar Pradesh,India,LOW
+MERCH00545,Zepto Express #686,GROCERY,Nashik,Maharashtra,India,LOW
+MERCH00546,Reliance Digital #562,ELECTRONICS,Dwarka,Delhi,India,MEDIUM
+MERCH00547,SonyLIV Subscriptions,ENTERTAINMENT,Thiruvananthapuram,Kerala,India,MEDIUM
+MERCH00548,Reliance Digital #414,ELECTRONICS,Kota,Rajasthan,India,MEDIUM
+MERCH00549,Tata CLiQ #174,ONLINE_RETAIL,Mangaluru,Karnataka,India,MEDIUM
+MERCH00550,Netflix India #258,ENTERTAINMENT,Coimbatore,Tamil Nadu,India,MEDIUM
+MERCH00551,Nykaa Beauty #289,ONLINE_RETAIL,Kota,Rajasthan,India,MEDIUM
+MERCH00552,DMart Supercenter,GROCERY,Ahmedabad,Gujarat,India,LOW
+MERCH00553,McDonalds India,DINING,Varanasi,Uttar Pradesh,India,LOW
+MERCH00554,Tanishq Jewellers #614,LUXURY,Thiruvananthapuram,Kerala,India,HIGH
+MERCH00555,Zomato Food #389,DINING,Hubballi,Karnataka,India,LOW
+MERCH00556,More Retail #213,GROCERY,Warangal,Telangana,India,LOW
+MERCH00557,Flipkart Online #641,ONLINE_RETAIL,Ahmedabad,Gujarat,India,MEDIUM
+MERCH00558,Uber India Mobility #929,TRAVEL,Mangaluru,Karnataka,India,MEDIUM
+MERCH00559,Barbeque Nation #696,DINING,Vadodara,Gujarat,India,LOW
+MERCH00560,Amazon India #205,ONLINE_RETAIL,Kozhikode,Kerala,India,MEDIUM
+MERCH00561,Blinkit Fast,GROCERY,Kolkata,West Bengal,India,LOW
+MERCH00562,Poorvika Mobiles,ELECTRONICS,South Delhi,Delhi,India,MEDIUM
+MERCH00563,Swiggy Bites,DINING,Ahmedabad,Gujarat,India,LOW
+MERCH00564,Croma Megastore #399,ELECTRONICS,Kozhikode,Kerala,India,MEDIUM
+MERCH00565,BigBasket Online #583,GROCERY,Udaipur,Rajasthan,India,LOW
+MERCH00566,BookMyShow #346,ENTERTAINMENT,Durgapur,West Bengal,India,MEDIUM
+MERCH00567,Poorvika Mobiles,ELECTRONICS,Vadodara,Gujarat,India,LOW
+MERCH00568,Louis Vuitton Mumbai,LUXURY,Thiruvananthapuram,Kerala,India,HIGH
+MERCH00569,IRCTC Rail #643,TRAVEL,Siliguri,West Bengal,India,LOW
+MERCH00570,Reliance Digital,ELECTRONICS,Pune,Maharashtra,India,MEDIUM
+MERCH00571,DMart Supercenter #677,GROCERY,Thrissur,Kerala,India,LOW
+MERCH00572,Tata Power,UTILITIES,Durgapur,West Bengal,India,LOW
+MERCH00573,PVR INOX Cinemas,ENTERTAINMENT,Vadodara,Gujarat,India,MEDIUM
+MERCH00574,Dr Lal PathLabs #599,HEALTHCARE,Kochi,Kerala,India,LOW
+MERCH00575,1mg Healthcare #694,HEALTHCARE,Thrissur,Kerala,India,LOW
+MERCH00576,CoinDCX Exchange,CRYPTO,Hyderabad,Telangana,India,CRITICAL
+MERCH00577,Fortis Hospital #920,HEALTHCARE,Dwarka,Delhi,India,LOW
+MERCH00578,Apple Store India,ELECTRONICS,Hyderabad,Telangana,India,MEDIUM
+MERCH00579,SonyLIV Subscriptions,ENTERTAINMENT,Pune,Maharashtra,India,CRITICAL
+MERCH00580,Air India #579,TRAVEL,Kochi,Kerala,India,MEDIUM
+MERCH00581,Zomato Food #107,DINING,South Delhi,Delhi,India,LOW
+MERCH00582,IndiGo Airlines #946,TRAVEL,Mysuru,Karnataka,India,MEDIUM
+MERCH00583,Samsung Plaza #956,ELECTRONICS,Varanasi,Uttar Pradesh,India,MEDIUM
+MERCH00584,Zomato Food,DINING,Varanasi,Uttar Pradesh,India,LOW
+MERCH00585,Vijay Sales #140,ELECTRONICS,Udaipur,Rajasthan,India,MEDIUM
+MERCH00586,Apollo Pharmacy,HEALTHCARE,Hubballi,Karnataka,India,LOW
+MERCH00587,Myntra Fashion #701,ONLINE_RETAIL,Coimbatore,Tamil Nadu,India,MEDIUM
+MERCH00588,Swiggy Bites,DINING,Chennai,Tamil Nadu,India,LOW
+MERCH00589,Poorvika Mobiles #542,ELECTRONICS,Lucknow,Uttar Pradesh,India,MEDIUM
+MERCH00590,Spotify India #150,ENTERTAINMENT,New Delhi,Delhi,India,MEDIUM
+MERCH00591,Tata CLiQ #994,ONLINE_RETAIL,Thrissur,Kerala,India,MEDIUM
+MERCH00592,Croma Megastore,ELECTRONICS,Siliguri,West Bengal,India,CRITICAL
+MERCH00593,Spotify India,ENTERTAINMENT,North Delhi,Delhi,India,HIGH
+MERCH00594,Montblanc Boutique,LUXURY,Kozhikode,Kerala,India,HIGH
+MERCH00595,Dominos Pizza #891,DINING,Nagpur,Maharashtra,India,LOW
+MERCH00596,Adani Gas #947,UTILITIES,Mangaluru,Karnataka,India,LOW
+MERCH00597,More Retail #288,GROCERY,Madurai,Tamil Nadu,India,LOW
+MERCH00598,Amazon India #203,ONLINE_RETAIL,Dwarka,Delhi,India,MEDIUM
+MERCH00599,Zomato Food,DINING,Bengaluru,Karnataka,India,LOW
+MERCH00600,IndiGo Airlines #503,TRAVEL,Thane,Maharashtra,India,MEDIUM

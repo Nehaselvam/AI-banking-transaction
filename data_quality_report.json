@@ -1,0 +1,205 @@
+{
+    "timestamp": "2026-08-17T14:09:26.089682",
+    "tables_summary": {
+        "Customers": {
+            "row_count": 5500,
+            "column_count": 11,
+            "columns": [
+                "customer_id",
+                "first_name",
+                "last_name",
+                "gender",
+                "date_of_birth",
+                "city",
+                "state",
+                "country",
+                "occupation",
+                "income",
+                "customer_since"
+            ]
+        },
+        "Accounts": {
+            "row_count": 7500,
+            "column_count": 8,
+            "columns": [
+                "account_id",
+                "customer_id",
+                "account_type",
+                "branch",
+                "account_open_date",
+                "account_status",
+                "current_balance",
+                "credit_limit"
+            ]
+        },
+        "Cards": {
+            "row_count": 8500,
+            "column_count": 8,
+            "columns": [
+                "card_id",
+                "customer_id",
+                "account_id",
+                "card_type",
+                "card_network",
+                "issue_date",
+                "expiry_date",
+                "card_status"
+            ]
+        },
+        "Merchants": {
+            "row_count": 600,
+            "column_count": 7,
+            "columns": [
+                "merchant_id",
+                "merchant_name",
+                "merchant_category",
+                "city",
+                "state",
+                "country",
+                "risk_level"
+            ]
+        },
+        "Transactions": {
+            "row_count": 104559,
+            "column_count": 11,
+            "columns": [
+                "transaction_id",
+                "account_id",
+                "card_id",
+                "merchant_id",
+                "transaction_date",
+                "transaction_type",
+                "transaction_amount",
+                "payment_method",
+                "transaction_status",
+                "location",
+                "device_type"
+            ]
+        },
+        "Fraud Alerts": {
+            "row_count": 10139,
+            "column_count": 8,
+            "columns": [
+                "fraud_id",
+                "transaction_id",
+                "fraud_type",
+                "fraud_score",
+                "risk_level",
+                "alert_status",
+                "detection_reason",
+                "created_at"
+            ]
+        }
+    },
+    "missing_values": {
+        "Customers": {},
+        "Accounts": {},
+        "Cards": {},
+        "Merchants": {},
+        "Transactions": {
+            "card_id": 75950,
+            "merchant_id": 31789
+        },
+        "Fraud Alerts": {}
+    },
+    "duplicates": {
+        "Customers": {
+            "primary_key": "customer_id",
+            "duplicate_count": 0
+        },
+        "Accounts": {
+            "primary_key": "account_id",
+            "duplicate_count": 0
+        },
+        "Cards": {
+            "primary_key": "card_id",
+            "duplicate_count": 0
+        },
+        "Merchants": {
+            "primary_key": "merchant_id",
+            "duplicate_count": 0
+        },
+        "Transactions": {
+            "primary_key": "transaction_id",
+            "duplicate_count": 0
+        },
+        "Fraud Alerts": {
+            "primary_key": "fraud_id",
+            "duplicate_count": 0
+        }
+    },
+    "referential_integrity": {
+        "Accounts_to_Customers": 0,
+        "Cards_to_Customers": 0,
+        "Cards_to_Accounts": 0,
+        "Transactions_to_Accounts": 0,
+        "Transactions_to_Cards": 0,
+        "Transactions_to_Merchants": 0,
+        "FraudAlerts_to_Transactions": 0
+    },
+    "domain_validations": {
+        "gender": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "account_type": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "account_status": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "card_type": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "card_network": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "card_status": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "risk_level": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "transaction_type": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "payment_method": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "transaction_status": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "device_type": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "fraud_type": {
+            "invalid_count": 0,
+            "status": "PASS"
+        },
+        "alert_status": {
+            "invalid_count": 0,
+            "status": "PASS"
+        }
+    },
+    "outliers_summary": {
+        "Q1_25th_percentile": 717.92,
+        "Median_50th_percentile": 1639.0,
+        "Q3_75th_percentile": 4392.66,
+        "IQR": 3674.73,
+        "Upper_Outlier_Threshold": 15416.85,
+        "Outliers_Count": 11156,
+        "Outliers_Percentage": 10.67
+    },
+    "data_quality_score": 100.0,
+    "issues_found": []
+}
